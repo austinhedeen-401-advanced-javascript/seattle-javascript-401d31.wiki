@@ -10,9 +10,26 @@
 * Write pseudo-code or comments
 * Replace comments with real code
 * Optimize the real code
+
 # Act like you make 000/hr
-* 
+What would your life look like?
+What people would you stop putting up with?
+What problems would you stop wasting time on?
+What things would you stop — and start — doing?
+## "Busyness" Isn't a Badge of Honor; It’s a Sign of Weakness
+## Busyness and Stress Are the Enemy
+## As You Think, So You Are
+## You Can Do Amazing Things, But Only If You Have Time to Do Them
+
 # How to think like a programmer
-* 
+## Understand
+## Plan
+## Divide
+## Stuck?
+* Debug
+* Reassess
+* Research
+## Practice
+
 # The 5 Whys and Hows
 * 
