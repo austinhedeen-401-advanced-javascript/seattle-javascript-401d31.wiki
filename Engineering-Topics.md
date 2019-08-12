@@ -32,4 +32,6 @@ What things would you stop — and start — doing?
 ## Practice
 
 # The 5 Whys and Hows
-* 
+A technique to explore the details of a problem.
+* List five reasons why the problem exists
+* Brainstorm five ways one might find a solution
